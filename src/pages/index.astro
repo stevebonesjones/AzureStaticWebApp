@@ -1,0 +1,60 @@
+---
+import "@fontsource/maven-pro/500.css";
+import "@fontsource/maven-pro/700.css";
+import "../styles.css";
+import services from "../data/services.json";
+import projects from "../data/projects.json";
+import testimonials from "../data/testimonials.json";
+import { contact, logo } from "../data/site.js";
+const noindex = import.meta.env.PUBLIC_NOINDEX === "true";
+---
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Brimstone Advantage Ltd | SQL Server and infrastructure consultancy</title>
+  <meta name="description" content="SQL Server administration, infrastructure consultancy and IT migration advice." />
+  {noindex && <meta name="robots" content="noindex, nofollow" />}
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="dark">
+    <div class="wrap bar">
+      <a class="brand" href="/">{logo ? <img src={logo} alt="Brimstone Advantage Ltd" height="48" /> : "Brimstone Advantage"}</a>
+      <nav aria-label="Main">
+        <a href="#about">About</a><a href="#services">Services</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+      </nav>
+    </div>
+    <div class="wrap hero">
+      <h1>SQL Server and infrastructure, looked after</h1>
+      <p>[Placeholder] One or two sentences on who you help and how.</p>
+      <a class="button" href="#contact">Get in touch</a>
+    </div>
+  </header>
+  <main id="main">
+    <section id="about" class="wrap">
+      <h2>About</h2>
+      <p>[Placeholder] A short introduction to Brimstone Advantage Ltd and its experience.</p>
+    </section>
+    <section id="services" class="wrap">
+      <h2>Services</h2>
+      <ul class="rows">{services.map((s) => <li><h3>{s.title}</h3><p>{s.text}</p></li>)}</ul>
+    </section>
+    <section id="projects" class="wrap">
+      <h2>Project highlights</h2>
+      <ul class="rows">{projects.map((p) => <li><h3>{p.title}</h3><p>{p.text}</p></li>)}</ul>
+    </section>
+    <section id="testimonials" class="wrap">
+      <h2>Testimonials</h2>
+      {testimonials.map((t) => <figure><blockquote>{t.quote}</blockquote><figcaption>{t.by}</figcaption></figure>)}
+    </section>
+  </main>
+  <footer id="contact" class="dark">
+    <div class="wrap">
+      <h2>Get in touch</h2>
+      <dl>{contact.map((c) => <><dt>{c.label}</dt><dd><a href={c.href}>{c.text}</a></dd></>)}</dl>
+      <p>© {new Date().getFullYear()} Brimstone Advantage Ltd</p>
+    </div>
+  </footer>
+</body>
+</html>

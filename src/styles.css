@@ -1,21 +1,30 @@
-* {
-  font-family: Arial, Helvetica, sans-serif;
-}
-
-html, body {
-  margin: 0;
-  border: 0;
-  padding: 0;
-  background-color: #fff;
-}
-
-main {
-  margin: auto;
-  width: 50%;
-  padding: 20px;
-}
-
-main > h1 {
-  text-align: center;
-  font-size: 3.5em;
-}
+:root{--not-black:#191a17;--sulphur:#d0d622;--not-white:#e6e6e6;--dark-grey:#404040;--light-grey:#656565}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--not-white);color:var(--dark-grey);font:500 1.125rem/1.333 "Maven Pro",system-ui,sans-serif}
+h1,h2,h3{color:var(--not-black);line-height:1.15;margin:0 0 .75rem}
+h1{font-size:clamp(2.25rem,6vw,4rem);max-width:16ch}
+h2{font-size:2rem}h3{font-size:1.25rem}
+p{max-width:65ch}
+a{color:inherit;text-underline-offset:.2em}
+a:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.wrap{max-width:66rem;margin:auto;padding:3rem 1.25rem}
+.dark{background:var(--not-black);color:var(--not-white)}
+.dark h1,.dark h2{color:var(--sulphur)}
+.bar{display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;align-items:center;padding-block:1rem;border-bottom:1px solid var(--light-grey)}
+.brand{font-weight:700;text-decoration:none}
+nav{display:flex;flex-wrap:wrap;gap:1.25rem}
+.button{display:inline-block;background:var(--sulphur);color:var(--not-black);font-weight:700;padding:.9rem 1.5rem;text-decoration:none}
+.button:hover{background:var(--not-white)}
+.button:focus-visible{outline-color:var(--not-white)}
+.hero{padding-block:5rem}
+.rows{list-style:none;padding:0;margin:0}
+.rows li{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(18rem,100%),1fr));gap:0 2rem;padding-block:1.5rem;border-top:2px solid var(--not-black)}
+.rows p{margin:0}
+figure{margin:0 0 2rem;padding-left:1.25rem;border-left:6px solid var(--not-black)}
+blockquote{margin:0 0 .5rem;font-size:1.4rem;max-width:45ch}
+dl{display:grid;grid-template-columns:auto 1fr;gap:.75rem 1.5rem}
+dd{margin:0;overflow-wrap:anywhere}
+.skip{position:absolute;left:-999rem}
+.skip:focus{left:1rem;top:1rem;background:var(--sulphur);color:var(--not-black);padding:.5rem}
