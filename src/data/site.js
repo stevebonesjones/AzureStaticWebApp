@@ -1,9 +1,9 @@
-// PLACEHOLDERS: copy the real values from the current site.
 export const contact = [
-  { label: "Email", href: "mailto:PLACEHOLDER@example.com", text: "[Email address]" },
-  { label: "Phone", href: "tel:+440000000000", text: "[Phone number]" },
-  { label: "LinkedIn", href: "https://www.linkedin.com/", text: "[LinkedIn link]" },
-  { label: "Twitter", href: "https://twitter.com/", text: "[Twitter link]" },
+  { label: "Email", href: "mailto:hello@brimstone.it", text: "hello@brimstone.it" },
+  { label: "Phone", href: "tel:+447905344970", text: "+44 7905 344 970" },
+  { label: "LinkedIn", href: "https://www.linkedin.com/in/brimstoneit/", text: "linkedin.com/in/brimstoneit" },
 ];
 // Put the logo in public/ and set e.g. "/logo.svg"
 export const logo = "";
+// Set to false to hide employer and client names across the page.
+export const showClients = true;
