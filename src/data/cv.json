@@ -1,0 +1,43 @@
+{
+ "about": [
+  "Director of Brimstone Advantage Ltd since 2014, providing IT and data consultancy. I combine deep technical expertise in cloud and on-premises infrastructure with data engineering and database administration.",
+  "I build lasting client relationships and have worked with organisations ranging from small not-for-profits to large consultancy firms."
+ ],
+ "skills": [
+  {"group":"Cloud platforms","items":"Azure, AWS"},
+  {"group":"Infrastructure","items":"Kubernetes, Docker, Azure VM"},
+  {"group":"Databases","items":"Azure SQL, SQL Server, PostgreSQL"},
+  {"group":"Data ingestion","items":"Azure Data Factory, Databricks"},
+  {"group":"Programming","items":"Python, PowerShell, T-SQL"},
+  {"group":"Working style","items":"Management, leadership, strategic planning, communication, business analysis"}
+ ],
+ "experience": [
+  {"role":"Senior DBA / Solutions Architect","client":"CGA Strategy by NielsenIQ","dates":"Jan 2018 to Dec 2024",
+   "summary":"Started as a DBA and grew into data engineering and infrastructure, guiding best practice on-premises and in Azure.",
+   "points":["Implemented an Azure Kubernetes cluster to automate the scaling of data mining processes.","Managed the Infrastructure department for 12 months, overseeing migration of on-premises assets to Azure.","Cut Azure Databricks costs by over £15K per month.","Planned and executed the lift-and-shift of the core SQL platform between two Azure CSPs, saving £30K per month and giving CGA full control of its cloud assets.","Owned and administered all Azure SQL and ETL services."]},
+  {"role":"Data Engineer","client":"Oldham Borough Council","dates":"June 2016 to November 2018",
+   "summary":"Won the council's tender for technical services to Community Service Innovation, then worked with stakeholders to understand and fix their data platform challenges.",
+   "points":["Led a data mining project joining disparate service data into a single view of an individual's interaction with local services."]},
+  {"role":"Infrastructure and Systems Admin","client":"SecureFast Plc","dates":"November 2014 to September 2021",
+   "summary":"IT solutions and consultancy for a growing security and fire products business.",
+   "points":["Upgraded to Windows Server 2012 and designed domain services, including AD and DNS.","Installed Remote Desktop Services so remote offices could use on-site applications.","Upgraded firewalls at the main site for better throughput and security."]},
+  {"role":"Data Engineering Consultant","client":"Elephant Kiosks Ltd","dates":"June 2014 to July 2019",
+   "summary":"Software and hardware for capturing patient engagement data across the country.",
+   "points":["Automated a reporting model to collect survey responses, using MySQL scripting.","Oversaw cloud infrastructure, applying best practice as the estate grew."]},
+  {"role":"IT Support Engineer","client":"Staffordshire primary schools","dates":"June 2014 to June 2021",
+   "summary":"Cost-effective IT for four primary schools, with a personal touch for pupils and teachers.",
+   "points":["Applied for and managed a DfE Rural Gigabit Connectivity project for one school.","Renewed and installed over 30 laptops.","Introduced Raspberry Pis for classroom-led learning.","Delivered two school-wide Wi-Fi improvement plans.","Migrated ageing Windows servers to current editions."]}
+ ],
+ "previous": [
+  {"role":"MIS Manager","dates":"2012 to 2014","text":"Led the MIS function, with financial and decision-support reporting, data warehousing and compliance reporting. Line-managed six team managers and 26 staff."},
+  {"role":"IT Systems Manager","dates":"2007 to 2012","text":"Ran infrastructure for an automotive software house, including a move to a physical data centre, SQL Server 2000 administration and SSRS KPI reporting."},
+  {"role":"Senior DBA","dates":"2006 to 2007","text":"Managed SQL Server databases for high-traffic online systems and led performance tuning supporting £1bn of business."},
+  {"role":"IT Systems Manager","dates":"2002 to 2006","text":"Led six technical staff running 50+ websites and 250+ databases for government-funded projects."},
+  {"role":"Senior DBA","dates":"1998 to 2002","text":"Managed SQL Server 6.5 to 2000 for PA Consulting, led migrations across 20+ servers and was seconded to the USA for a major migration in 2000/2001."},
+  {"role":"Developer","dates":"1996 to 1998","text":"Built software with VB5 and Sybase SQL Server 11."}
+ ],
+ "education": [
+  {"what":"M.Sc. Numerical Analysis with Computing","where":"UMIST, Manchester","dates":"1994 to 1995"},
+  {"what":"B.Sc. (Hons) Mathematics, 2:1","where":"University of Central Lancashire","dates":"1991 to 1994"}
+ ]
+}
