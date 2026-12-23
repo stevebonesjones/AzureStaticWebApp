@@ -5,7 +5,8 @@ import "../styles.css";
 import services from "../data/services.json";
 import projects from "../data/projects.json";
 import testimonials from "../data/testimonials.json";
-import { contact, logo } from "../data/site.js";
+import cv from "../data/cv.json";
+import { contact, logo, showClients } from "../data/site.js";
 const noindex = import.meta.env.PUBLIC_NOINDEX === "true";
 ---
 <html lang="en-GB">
@@ -22,7 +23,7 @@ const noindex = import.meta.env.PUBLIC_NOINDEX === "true";
     <div class="wrap bar">
       <a class="brand" href="/">{logo ? <img src={logo} alt="Brimstone Advantage Ltd" height="48" /> : "Brimstone Advantage"}</a>
       <nav aria-label="Main">
-        <a href="#about">About</a><a href="#services">Services</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+        <a href="#about">About</a><a href="#services">Services</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
       </nav>
     </div>
     <div class="wrap hero">
@@ -34,11 +35,31 @@ const noindex = import.meta.env.PUBLIC_NOINDEX === "true";
   <main id="main">
     <section id="about" class="wrap">
       <h2>About</h2>
-      <p>[Placeholder] A short introduction to Brimstone Advantage Ltd and its experience.</p>
+      {cv.about.map((t) => <p>{t}</p>)}
     </section>
     <section id="services" class="wrap">
       <h2>Services</h2>
       <ul class="rows">{services.map((s) => <li><h3>{s.title}</h3><p>{s.text}</p></li>)}</ul>
+    </section>
+    <section id="experience" class="wrap">
+      <h2>Experience</h2>
+      <ol class="timeline">{cv.experience.map((e) => (
+        <li>
+          <h3>{e.role}</h3>
+          <p class="meta">{showClients && <>{e.client} · </>}{e.dates}</p>
+          <p>{e.summary}</p>
+          <ul>{e.points.map((x) => <li>{x}</li>)}</ul>
+        </li>))}
+      </ol>
+      <h3 class="sub">Earlier career</h3>
+      <ul class="rows">{cv.previous.map((e) => <li><h3>{e.role}<span class="meta"> · {e.dates}</span></h3><p>{e.text}</p></li>)}</ul>
+    </section>
+    <section id="skills" class="wrap">
+      <h2>Skills and education</h2>
+      <div class="two">
+        <dl class="skills">{cv.skills.map((k) => <><dt>{k.group}</dt><dd>{k.items}</dd></>)}</dl>
+        <ul class="edu">{cv.education.map((e) => <li><strong>{e.what}</strong><br />{e.where}, {e.dates}</li>)}</ul>
+      </div>
     </section>
     <section id="projects" class="wrap">
       <h2>Project highlights</h2>
