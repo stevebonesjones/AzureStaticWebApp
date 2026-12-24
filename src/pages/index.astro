@@ -14,6 +14,7 @@ const noindex = import.meta.env.PUBLIC_NOINDEX === "true";
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Brimstone Advantage Ltd | SQL Server and infrastructure consultancy</title>
+  <link rel="icon" type="image/png" href="/favicon.png" />
   <meta name="description" content="SQL Server administration, infrastructure consultancy and IT migration advice." />
   {noindex && <meta name="robots" content="noindex, nofollow" />}
 </head>
@@ -63,11 +64,11 @@ const noindex = import.meta.env.PUBLIC_NOINDEX === "true";
     </section>
     <section id="projects" class="wrap">
       <h2>Project highlights</h2>
-      <ul class="rows">{projects.map((p) => <li><h3>{p.title}</h3><p>{p.text}</p></li>)}</ul>
+      <ul class="rows">{projects.map((p) => <li><h3>{p.title}</h3><div>{showClients && <p class="meta">{p.client}</p>}<p>{p.text}</p>{p.link && <p><a href={p.link}>{p.linkText}</a></p>}</div></li>)}</ul>
     </section>
     <section id="testimonials" class="wrap">
       <h2>Testimonials</h2>
-      {testimonials.map((t) => <figure><blockquote>{t.quote}</blockquote><figcaption>{t.by}</figcaption></figure>)}
+      {testimonials.map((t) => <figure><blockquote>{t.quote}</blockquote><figcaption>{showClients ? t.by : "Client testimonial"}</figcaption></figure>)}
     </section>
   </main>
   <footer id="contact" class="dark">
