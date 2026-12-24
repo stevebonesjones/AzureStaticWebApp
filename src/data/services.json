@@ -1,5 +1,14 @@
 [
- {"title":"SQL Server database administration","text":"[Placeholder] Looking after SQL Server, on-premises and in Azure."},
- {"title":"Infrastructure consultancy","text":"[Placeholder] Planning and improving the systems your business runs on."},
- {"title":"IT migration advice","text":"[Placeholder] Guidance on moving systems and data with fewer surprises."}
+ {
+  "title": "SQL Server database administration",
+  "text": "Over 15 years of SQL Server experience: configuration, performance tuning, T-SQL development and data migration, on-premises and in Azure (SQL Server on virtual machines and Azure SQL Database)."
+ },
+ {
+  "title": "Infrastructure consultancy",
+  "text": "[Placeholder] Planning and improving the systems your business runs on."
+ },
+ {
+  "title": "IT migration advice",
+  "text": "Migrations from many platforms into SQL Server, and data transfers into PostgreSQL and MySQL, planned to keep disruption low."
+ }
 ]

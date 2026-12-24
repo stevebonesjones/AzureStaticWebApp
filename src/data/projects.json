@@ -1,4 +1,9 @@
 [
- {"title":"[Placeholder] Project one","text":"[Placeholder] The problem, what was done and the result."},
- {"title":"[Placeholder] Project two","text":"[Placeholder] The problem, what was done and the result."}
+ {"title":"SQL Server edition downgrade and migration","client":"CGA Strategy by NielsenIQ",
+  "text":"Moved 300+ databases from SQL Server Enterprise to Standard edition on a new Azure virtual machine, using backup and restore from Azure blob storage, PowerShell, dbatools and T-SQL, with minimal disruption. The change saved over £3K per month."},
+ {"title":"Joined-up data for the Troubled Families programme","client":"Oldham Council",
+  "text":"Won the council's tender, then consolidated many agency data sources into one SQL Server database, loaded with SSIS, that fed a matching engine to give a single view of a person's or family's use of local services. Finished with documentation and training so the council's team could run it themselves.",
+  "link":"/OMBC-case-study.pdf","linkText":"Read the case study (PDF)"},
+ {"title":"Automating survey data processing","client":"Elephant Kiosks",
+  "text":"Replaced a lengthy manual calculation of weighted survey results with MySQL stored procedures, saving many hours of labour each month. This meant reverse engineering the survey front end against the back-end data tables."}
 ]
