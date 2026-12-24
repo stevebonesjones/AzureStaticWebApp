@@ -1,4 +1,4 @@
-# Home of demo.brimstone.it
+# Home of https://demo.brimstone.it
 
 Edit the web pages within the src directory - the action will automatically deploy to the brimstone.it static Web App in Azure. 
 
