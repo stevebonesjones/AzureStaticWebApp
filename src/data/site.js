@@ -4,6 +4,6 @@ export const contact = [
   { label: "LinkedIn", href: "https://www.linkedin.com/in/brimstoneit/", text: "linkedin.com/in/brimstoneit" },
 ];
 // Put the logo in public/ and set e.g. "/logo.svg"
-export const logo = "";
+export const logo = "/brimstone-logo.png";
 // Set to false to hide employer and client names across the page.
 export const showClients = true;
