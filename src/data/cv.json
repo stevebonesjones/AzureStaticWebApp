@@ -12,6 +12,9 @@
   {"group":"Working style","items":"Management, leadership, strategic planning, communication, business analysis"}
  ],
  "experience": [
+  {"role":"Senior DBA","client":"Devonshires Solicitors","dates":"April 2025 to present",
+   "summary":"Database Administration and prokect delivery on cloud migration projects",
+   "points":["DBA lead on Cloud migration to Azure","Application upgrades for critical in house system"]},
   {"role":"Senior DBA / Solutions Architect","client":"CGA Strategy by NielsenIQ","dates":"Jan 2018 to Dec 2024",
    "summary":"Started as a DBA and grew into data engineering and infrastructure, guiding best practice on-premises and in Azure.",
    "points":["Implemented an Azure Kubernetes cluster to automate the scaling of data mining processes.","Managed the Infrastructure department for 12 months, overseeing migration of on-premises assets to Azure.","Cut Azure Databricks costs by over £15K per month.","Planned and executed the lift-and-shift of the core SQL platform between two Azure CSPs, saving £30K per month and giving CGA full control of its cloud assets.","Owned and administered all Azure SQL and ETL services."]},
